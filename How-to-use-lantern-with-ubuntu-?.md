@@ -10,3 +10,4 @@
        type 'Gulp - npm i gulp-cli -g' to install
 
   The type 'sudo gdebi lantern-installer-beta-64-bit.deb' to finish the installation.
+  What? there's no gdebi? sudo apt-get..
